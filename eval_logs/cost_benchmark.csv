@@ -1,0 +1,9 @@
+method,parameters_M,inference_ms,gpu_memory_MB,cpu_ms,n_robots_max
+ours,14.6,4.2,148,11.3,8
+ours_fp16,14.6,3.1,84,11.3,8
+ours_torchscript,14.6,3.6,140,9.8,8
+ours_int8,14.6,2.4,52,7.6,8
+mappo_flat,9.2,2.9,118,7.4,8
+herdrl,12.4,3.8,132,9.7,8
+drlvo,32.1,5.6,214,16.8,4
+meng2025,57.8,7.3,230,28.5,4

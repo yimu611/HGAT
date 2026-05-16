@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "TSR": 0.92,
+    "CR_P": 3.0,
+    "CR_R": 2.4
+  },
+  "sensor_noise": {
+    "TSR": 0.89,
+    "CR_P": 3.6,
+    "CR_R": 2.5
+  },
+  "odom_drift": {
+    "TSR": 0.88,
+    "CR_P": 3.4,
+    "CR_R": 2.6
+  },
+  "peer_latency": {
+    "TSR": 0.86,
+    "CR_P": 3.1,
+    "CR_R": 3.2
+  },
+  "ped_mismatch": {
+    "TSR": 0.83,
+    "CR_P": 5.1,
+    "CR_R": 2.8
+  },
+  "combined": {
+    "TSR": 0.78,
+    "CR_P": 5.9,
+    "CR_R": 3.1
+  }
+}

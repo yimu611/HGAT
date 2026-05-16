@@ -1,0 +1,6 @@
+category,count,fraction,proposed_mitigation,projected_recovery_pp
+transparent_surface,27,0.338,RGB-D fusion,4.1
+three_way_deadlock,18,0.225,stochastic tie-break,2.0
+fast_pedestrian,16,0.200,depth camera + speed predictor,2.5
+peer_occlusion,12,0.150,UWB + re-id,1.3
+other,7,0.087,---,---

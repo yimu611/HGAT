@@ -1,0 +1,20 @@
+{
+  "world": "autolab",
+  "n_eval_episodes": 100,
+  "horizon": 200,
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "metrics": [
+    "TSR",
+    "CR_P",
+    "CR_R",
+    "time_s",
+    "speed",
+    "msd"
+  ],
+  "created_at": "2025-11-04T09:21:33Z"
+}
